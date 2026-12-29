@@ -32,6 +32,8 @@ A custom **CNN** built with TensorFlow/Keras:
 ### Training & Validation Curves
 ![Training and Validation Curves](training_curves.png)
 
+Trained Model: [Solar_panel_cnn_model.keras (Google Drive)](https://drive.google.com/file/d/1hIsWo_BApbUL1nOelVRUsbf_yZTUMwLU/view?usp=sharing)
+
 ## How to Run
 1. Open `solar_panel_defect_detection_dip.ipynb` in **Google Colab**.
 2. Enable GPU: **Runtime → Change runtime type → T4 GPU**.
